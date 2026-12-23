@@ -12,6 +12,8 @@ use Xumaflux\Filterable\FilterHandler;
 /**
  * @mixin \Illuminate\Database\Eloquent\Model
  *
+ * @method static \Illuminate\Database\Eloquent\Builder<static> filterUsing(\Xumaflux\Filterable\Contracts\Filter<static>|class-string<\Xumaflux\Filterable\Contracts\Filter<static>> $filter)
+ *
  * @phpstan-require-extends \Illuminate\Database\Eloquent\Model
  * @phpstan-ignore trait.unused
  */
