@@ -1,0 +1,70 @@
+{
+  "preset": "empty",
+  "exclude": [
+    "bootstrap/cache",
+    "build",
+    "coverage",
+    "storage"
+  ],
+  "rules": {
+    "@PER-CS3x0": true,
+    "no_extra_blank_lines": {
+      "tokens": [
+        "extra",
+        "use"
+      ]
+    },
+    "no_whitespace_in_blank_line": true,
+    "array_syntax": {
+      "syntax": "short"
+    },
+    "cast_spaces": {
+      "space": "single"
+    },
+    "not_operator_with_successor_space": true,
+    "single_quote": true,
+    "no_unused_imports": true,
+    "ordered_imports": {
+      "imports_order": [
+        "class",
+        "function",
+        "const"
+      ],
+      "sort_algorithm": "alpha"
+    },
+    "single_trait_insert_per_statement": true,
+    "ordered_interfaces": {
+      "case_sensitive": false,
+      "direction": "ascend",
+      "order": "alpha"
+    },
+    "ordered_types": {
+      "case_sensitive": false,
+      "null_adjustment": "always_last",
+      "sort_algorithm": "none"
+    },
+    "class_attributes_separation": {
+      "elements": {
+        "case": "none",
+        "const": "none",
+        "method": "one",
+        "property": "one",
+        "trait_import": "none"
+      }
+    },
+    "single_class_element_per_statement": {
+      "elements": [
+        "const",
+        "property"
+      ]
+    },
+    "fully_qualified_strict_types": {
+      "import_symbols": false,
+      "phpdoc_tags": []
+    },
+    "phpdoc_align": {
+      "align": "left",
+      "spacing": 1
+    }
+  }
+}

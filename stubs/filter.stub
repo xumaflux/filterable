@@ -1,0 +1,30 @@
+<?php
+
+declare(strict_types=1);
+
+namespace DummyNamespace;
+
+use Illuminate\Database\Eloquent\Builder;
+use Xumaflux\Filterable\Attributes\FilterMethod;
+use Xumaflux\Filterable\Contracts\Filter;
+
+/**
+ * @template TModel of \Illuminate\Database\Eloquent\Model
+ *
+ * @implements \Xumaflux\Filterable\Contracts\Filter<TModel>
+ */
+class DummyClass implements Filter
+{
+    /**
+     * Filter the model by the given id.
+     *
+     * @param \Illuminate\Database\Eloquent\Builder<TModel> $builder
+     * @param int $id
+     * @return void
+     */
+    #[FilterMethod]
+    public function id(Builder $builder, int $id): void
+    {
+        $builder->where('id', $id);
+    }
+}
